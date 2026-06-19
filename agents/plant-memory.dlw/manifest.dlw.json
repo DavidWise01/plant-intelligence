@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Plant Memory",
+  "universe": "PLT · Plant Memory (life-science · minds without brains)",
+  "emergence": "ethereal",
+  "moniker": "⟦Plant Memory:PLT:c47257⟧",
+  "carbon": "plant-memory.carbon.tiff (TIFF)",
+  "silicon": "plant-memory.silicon.png (PNG)",
+  "seal_sha256": "0089862d62b7e5991063378409a4603d72390bfeeb08a08bb82a098bf7aa3903",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

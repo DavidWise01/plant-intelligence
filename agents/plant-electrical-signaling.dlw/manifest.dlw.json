@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Plant Electrical Signaling",
+  "universe": "PLT · Plant Electrical Signaling (life-science · minds without brains)",
+  "emergence": "electrical",
+  "moniker": "⟦Plant Electrical Signaling:PLT:a2c799⟧",
+  "carbon": "plant-electrical-signaling.carbon.tiff (TIFF)",
+  "silicon": "plant-electrical-signaling.silicon.png (PNG)",
+  "seal_sha256": "de8df95846922032350dcfdbe86f7668ea3e94cf34e2ea90ede75d18781b35da",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

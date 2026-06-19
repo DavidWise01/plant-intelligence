@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Root Tip (Apex)",
+  "universe": "PLT · The Root Tip (Apex) (life-science · minds without brains)",
+  "emergence": "natural",
+  "moniker": "⟦The Root Tip (Apex):PLT:cf12ca⟧",
+  "carbon": "the-root-tip.carbon.tiff (TIFF)",
+  "silicon": "the-root-tip.silicon.png (PNG)",
+  "seal_sha256": "49be62a1ea0629e4dd44b5adeccbfa35ae6d7759182baf6c47b77ae3faddb7b1",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

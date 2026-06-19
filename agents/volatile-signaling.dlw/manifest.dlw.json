@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Volatile Signaling",
+  "universe": "PLT · Volatile Signaling (life-science · minds without brains)",
+  "emergence": "electrical",
+  "moniker": "⟦Volatile Signaling:PLT:ca83a3⟧",
+  "carbon": "volatile-signaling.carbon.tiff (TIFF)",
+  "silicon": "volatile-signaling.silicon.png (PNG)",
+  "seal_sha256": "f5517d156a60a623eca06cbbdd8568796025781944dcc3a842b75fe7cf06fd21",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

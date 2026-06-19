@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Mimosa & the Learning Claim",
+  "universe": "PLT · Mimosa & the Learning Claim (life-science · minds without brains)",
+  "emergence": "ethereal",
+  "moniker": "⟦Mimosa & the Learning Claim:PLT:7db29e⟧",
+  "carbon": "mimosa-and-the-learning-claim.carbon.tiff (TIFF)",
+  "silicon": "mimosa-and-the-learning-claim.silicon.png (PNG)",
+  "seal_sha256": "015a8ba77deb8963b26f99dffc9839205d7c5791ba4949739d1d08132bf17574",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Plant Neurobiology",
+  "universe": "PLT · Plant Neurobiology (life-science · minds without brains)",
+  "emergence": "ethereal",
+  "moniker": "⟦Plant Neurobiology:PLT:a1f72c⟧",
+  "carbon": "plant-neurobiology.carbon.tiff (TIFF)",
+  "silicon": "plant-neurobiology.silicon.png (PNG)",
+  "seal_sha256": "b1ef1acab422e7fd90b1822f8d2e613c0b05e02a19103b4314888effcad29662",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

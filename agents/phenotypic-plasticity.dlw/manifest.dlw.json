@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Phenotypic Plasticity",
+  "universe": "PLT · Phenotypic Plasticity (life-science · minds without brains)",
+  "emergence": "spiritual",
+  "moniker": "⟦Phenotypic Plasticity:PLT:c2e090⟧",
+  "carbon": "phenotypic-plasticity.carbon.tiff (TIFF)",
+  "silicon": "phenotypic-plasticity.silicon.png (PNG)",
+  "seal_sha256": "19169555d822a25b73d2dcba2d01d8a8792b76d98f7e011f496b7b1f31abc2fe",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

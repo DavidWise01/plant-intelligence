@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Charles Darwin",
+  "universe": "PLT · Charles Darwin (life-science · minds without brains)",
+  "emergence": "spiritual",
+  "moniker": "⟦Charles Darwin:PLT:3dd324⟧",
+  "carbon": "charles-darwin.carbon.tiff (TIFF)",
+  "silicon": "charles-darwin.silicon.png (PNG)",
+  "seal_sha256": "577f8d320d81812898b4ed4c2ceb56f03c8d46022a441e678bf9dc69a6b5bcec",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Transition Zone",
+  "universe": "PLT · The Transition Zone (life-science · minds without brains)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Transition Zone:PLT:74b721⟧",
+  "carbon": "the-transition-zone.carbon.tiff (TIFF)",
+  "silicon": "the-transition-zone.silicon.png (PNG)",
+  "seal_sha256": "4cd34e2aaea8744d1d8792a3c0bb47ca956b9a7f8ec5968345c19ca696b0bc8e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

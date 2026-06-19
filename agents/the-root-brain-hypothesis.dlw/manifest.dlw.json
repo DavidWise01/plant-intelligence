@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Root-Brain Hypothesis",
+  "universe": "PLT · The Root-Brain Hypothesis (life-science · minds without brains)",
+  "emergence": "spiritual",
+  "moniker": "⟦The Root-Brain Hypothesis:PLT:1e3f1d⟧",
+  "carbon": "the-root-brain-hypothesis.carbon.tiff (TIFF)",
+  "silicon": "the-root-brain-hypothesis.silicon.png (PNG)",
+  "seal_sha256": "1e837422abb91c5df495aa0fe583d9a822414516fd15006b9cb0dbe65da5c54e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
