@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 777
+slug  : plant-intelligence
+seal  : 281bfdbfb5307695bdf93d7cad5a11e06b6295fb93a0f049ef05ec028e3b6660
+prev  : fb39a5871a88bf6323908e19841961c79eab0cb4dae27c7fa09c333316382011
+link  : ba630e417f0c2b8226515959cb5c83f29cd1e4d3c267befb83bdded1d7ee2201
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
